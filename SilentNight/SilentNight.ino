@@ -1,3 +1,15 @@
+/*
+ * Silent Night — A Christmas Music Box
+ *
+ * Made with curiosity, patience,
+ * and a little Christmas magic.
+ *
+ * December 2026
+ * sttraveler & ChatGPT
+ *
+ * Merry Christmas, wherever you are.
+ */
+
 #include <M5Unified.h>
 #include "src/scene/MusicBoxScene.h"
 #include "src/audio/WinterAudio.h"
