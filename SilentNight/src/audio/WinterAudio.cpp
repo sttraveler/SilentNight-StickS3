@@ -3,7 +3,7 @@
 #include <string.h>
 #ifndef __wasm__
 #include <M5Unified.h>
-constexpr uint8_t SYSTEM_VOLUME=120;
+constexpr uint8_t SYSTEM_VOLUME=200;
 #endif
 namespace audio {
 WinterAudio winter;
